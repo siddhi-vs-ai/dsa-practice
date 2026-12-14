@@ -1,2 +1,8 @@
-# dsa-slowly
-my dsa practice notes and solved questions
+# dsa slowly
+
+i am learning dsa one topic at a time
+some days i solve it myself
+some days ai saves me
+
+currently on arrays
+
