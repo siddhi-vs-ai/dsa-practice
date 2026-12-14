@@ -1,4 +1,4 @@
-# dsa slowly
+# dsa practice
 
 i am learning dsa one topic at a time
 some days i solve it myself
